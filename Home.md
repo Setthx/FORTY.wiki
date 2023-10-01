@@ -1,2 +1,1 @@
-Welcome to the FORTY wiki!
-![scratch](https://github.com/Setthx/FORTY/assets/146655597/90de8f0a-1e26-49d3-a9dd-100109f2b663)
+📀  𝐇𝐨𝐰 𝐭𝐨 𝐩𝐥𝐚𝐲 𝐅𝐨𝐫𝐭𝐲 𝐑𝐨𝐥𝐞𝐩𝐥𝐚𝐲 𝟏𝟖𝟒𝟗  📀

@@ -3,3 +3,6 @@
 **ส่วนนี้จะเป็นการอธิบายเกี๋ยวกับวิธีการเล่นของเมือง Forty Roleplay ต่างๆ ( เบื้องต้น )**
 ***
 ![1](https://github.com/Setthx/FORTY/assets/146655597/8b08c33a-5c78-4135-9065-c649ae6cfa5d)
+
+📀  𝐄𝐌𝐎𝐓𝐄 𝐀𝐂𝐓𝐈𝐎𝐍   📀
+![2](https://github.com/Setthx/FORTY/assets/146655597/94cdf80d-552e-40d3-b97f-c1ef034e2fd4)

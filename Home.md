@@ -6,3 +6,6 @@
 
 📀  𝐄𝐌𝐎𝐓𝐄 𝐀𝐂𝐓𝐈𝐎𝐍   📀
 ![2](https://github.com/Setthx/FORTY/assets/146655597/94cdf80d-552e-40d3-b97f-c1ef034e2fd4)
+
+📀  𝐅𝟔 𝐌𝐄𝐍𝐔   📀
+![3](https://github.com/Setthx/FORTY/assets/146655597/d33f3562-8ec3-4f86-a20f-3f99fd3ee166)

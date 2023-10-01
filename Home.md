@@ -2,7 +2,7 @@
 
 **ส่วนนี้จะเป็นการอธิบายเกี๋ยวกับวิธีการเล่นของเมือง Forty Roleplay ต่างๆ ( เบื้องต้น )**
 ***
-# ![i](https://github.com/Setthx/FORTY/assets/146655597/2321ba5f-2d42-484c-9f3b-6cd4ffe360e0)
+![i](https://github.com/Setthx/FORTY/assets/146655597/2321ba5f-2d42-484c-9f3b-6cd4ffe360e0) คือการเปิดกระเป๋า
 
 
 
